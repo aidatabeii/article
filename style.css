@@ -1,0 +1,66 @@
+/* style.css */
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700&display=swap');
+
+body {
+  font-family: 'Vazirmatn', sans-serif;
+  direction: rtl;
+  margin: 0;
+  background-color: #f6f9fc;
+  color: #222;
+  line-height: 2;
+}
+
+.container {
+  max-width: 900px;
+  margin: 60px auto;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  padding: 40px;
+  transition: all 0.3s ease-in-out;
+}
+
+h1 {
+  background: linear-gradient(to left, #43cea2, #185a9d);
+  color: white;
+  padding: 20px;
+  border-radius: 12px;
+  font-size: 20px;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.author {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+#article p {
+  margin-bottom: 20px;
+  font-size: 1.1rem;
+}
+
+button#likeButton {
+  background-color: #43cea2;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+  margin-top: 30px;
+}
+
+button#likeButton:hover {
+  background-color: #2ebd95;
+}
+
+#likeCount {
+  font-weight: bold;
+  font-size: 1.2rem;
+  margin-right: 10px;
+  vertical-align: middle;
+}
